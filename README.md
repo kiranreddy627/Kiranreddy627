@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Omkiran Reddy</h1>
+<h1 align="center">Hi 👋, I'm Kiran Reddy Bojja</h1>
 <h3 align="center">I am proficient at building efficient Web applications. I continuously upskill by learning new technologies to improve my craft.</h3>
 
 - 🔭 I’m currently working on **full-stack development.**
